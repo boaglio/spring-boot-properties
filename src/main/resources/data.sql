@@ -3,7 +3,7 @@
 -- 2016-11
 --
 -- use spring-boot-prop;
- drop table property IF EXISTS;
+ DROP TABLE IF EXISTS property;
 
 CREATE TABLE property (
 id MEDIUMINT NOT NULL AUTO_INCREMENT,

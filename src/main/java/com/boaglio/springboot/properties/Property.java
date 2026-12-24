@@ -1,8 +1,8 @@
 package com.boaglio.springboot.properties;
 
-import javax.persistence.Entity;
+import jakarta.persistence.Entity;
 
-import javax.persistence.Id;
+import jakarta.persistence.Id;
 
 @Entity
 public class Property {
